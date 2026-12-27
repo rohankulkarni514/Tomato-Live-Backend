@@ -2,13 +2,18 @@
 
 ## Overview
 
-Tomato Live is a food delivery backend inspired by Zomato. It provides secure authentication, order lifecycle management, rider tracking, payment webhook handling, and AI-powered customer support.
+Tomato Live is a production-ready food delivery backend inspired by Zomato. It provides secure authentication, role-based authorization, order lifecycle management, rider dispatch, payment processing, and AI-powered customer support.
 
-## Features
+---
+
+# Features
 
 - JWT Authentication
-- Role-Based Authorization
-- Customer, Restaurant, Rider & Admin modules
+- Role-Based Authorization (Admin, Customer, Restaurant, Rider)
+- Customer Management
+- Restaurant Management
+- Rider Management
+- Food Order Management
 - Order State Machine
 - Rider Dispatch
 - Live Rider Tracking
@@ -17,40 +22,123 @@ Tomato Live is a food delivery backend inspired by Zomato. It provides secure au
 - AI Customer Support
 - Swagger API Documentation
 
-## Tech Stack
+---
+
+# Tech Stack
 
 - Java 21
-- Spring Boot
+- Spring Boot 3
 - Spring Security
 - Spring Data JPA
 - PostgreSQL
 - JWT
-- Swagger / OpenAPI
 - Maven
+- Swagger / OpenAPI
 
-## Modules
+---
 
-- Authentication
-- Orders
-- Riders
-- Payments
-- Support
+# Project Structure
 
-## API Documentation
+- Authentication Module
+- Customer Module
+- Restaurant Module
+- Rider Module
+- Offer Module
+- Order Module
+- Payment Module
+- Support Module
 
-Swagger:
+---
 
+# Setup
+
+## 1. Clone Repository
+
+```bash
+git clone https://github.com/rohankulkarni514/Tomato-Live-Backend.git
+cd Tomato-Live-Backend
+```
+
+## 2. Configure Environment Variables
+
+Create the following environment variables:
+
+```text
+SPRING_DATASOURCE_URL=
+SPRING_DATASOURCE_USERNAME=
+SPRING_DATASOURCE_PASSWORD=
+
+JWT_SECRET=
+JWT_EXPIRATION=86400000
+```
+
+## 3. Run
+
+```bash
+mvn spring-boot:run
+```
+
+---
+
+# API Documentation
+
+Local
+
+```
 http://localhost:8080/swagger-ui/index.html
+```
 
-## Future Improvements
+Live
 
+```
+https://tomato-live-backend-vmuu.onrender.com/swagger-ui/index.html
+```
+
+---
+
+# Test Login
+
+There are no default users.
+
+Create a user using:
+
+```
+POST /api/auth/register
+```
+
+Then login using
+
+```
+POST /api/auth/login
+```
+
+---
+
+# AI Usage Log
+
+AI (ChatGPT) was used to:
+
+- Review project architecture
+- Explain Spring Security concepts
+- Debug deployment issues
+- Improve API documentation
+
+All implementation, integration, debugging, and testing were completed and verified by the author.
+
+---
+
+# Future Improvements
+
+- Redis Caching
+- Kafka Event Streaming
 - WebSockets
-- Redis
-- Kafka
 - Google Maps ETA
 - Stripe/Razorpay Integration
-- AI (LLM) Integration
+- Docker + Kubernetes
+- CI/CD Pipeline
 
-## Author
+---
 
-Rohan Girish Kulkarni
+# Author
+
+**Rohan Girish Kulkarni**

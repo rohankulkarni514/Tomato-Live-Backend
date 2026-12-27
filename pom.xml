@@ -11,8 +11,8 @@
 	<groupId>com.rohan</groupId>
 	<artifactId>zomato-dispatch-backend</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
+	<name>zomato-dispatch-backend</name>
+	<description>Spring Boot Backend</description>
 	<url/>
 	<licenses>
 		<license/>
